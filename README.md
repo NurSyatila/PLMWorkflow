@@ -31,8 +31,6 @@ The repository contains scripts, example datasets, and Jupyter notebooks for pro
 
 The main scripts and datasets are available in the scripts/ and data/ directories, respectively.
 
-⸻
-
 ## Installation
 
 ### Option 1: Create a Conda Environment
@@ -62,7 +60,6 @@ jupyter-lab
 
 JupyterLab will normally open in the default web browser. Alternatively, the notebooks can be run using Google Colab.
 
-⸻
 
 ## Workflows
 
@@ -96,7 +93,6 @@ python scripts/GFP_practice.py \
     -feature t_scales \
     -model gpr
 ```
-⸻
 
 ### 2. SL-AAFeat: Supervised Learning with Amino Acid Descriptors
 
@@ -130,7 +126,6 @@ python scripts/slearn.py \
     -o results/aafeat_ms_whim_scores_optim \
     -nt 5
 ```
-⸻
 
 ### 3. SL-Embed: Supervised Learning with Frozen PLM Embeddings
 
@@ -167,7 +162,6 @@ python scripts/slearn.py \
     -o results/embed_esm2_t6_8M_UR50D_mean_optim \
     -nt 5
 ```
-⸻
 
 ### 4. PLM Fine-Tuning
 
@@ -233,7 +227,6 @@ python scripts/finetune.py \
     -nt1 3 \
     -nt2 3
 ```
-⸻
 
 ## Data and Code Availability
 
